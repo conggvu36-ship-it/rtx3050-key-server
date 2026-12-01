@@ -11,17 +11,17 @@
 {
   "keys": [
     {
-      "key": "THC-001",
+      "key": "THC-002",
       "active": true,
       "expires": "2027-01-01"
     },
     {
-      "key": "THC-002",
+      "key": "THC-003",
       "active": true,
       "expires": "2027-02-01"
     },
     {
-      "key": "THC-003",
+      "key": "THC-004",
       "active": true,
       "expires": "2027-03-01"
     }

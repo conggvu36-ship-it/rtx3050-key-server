@@ -34,8 +34,10 @@ def activate():
 
         return jsonify(ok=False, message="KEY khong ton tai"), 403
 
+   
     except Exception as error:
-    print("ACTIVATE ERROR:", repr(error), flush=True)
-    return jsonify(ok=False, message=str(error)), 500
+        print("ACTIVATE ERROR:", repr(error), flush=True)
+        return jsonify(ok=False, message=str(error)), 500
+
 if __name__ == "__main__":
     app.run()
